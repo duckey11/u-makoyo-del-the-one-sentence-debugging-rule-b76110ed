@@ -7,7 +7,7 @@ to /output/entry.txt. Deterministic: no network, no randomness, no clock.
 
 import os
 
-RULE = "When a call returns success but nothing changed, read the result back and prove the write actually landed before you trust the green status."
+RULE = "When a call claims success but nothing changed, read the result back and prove the write actually landed before you trust the green status."
 
 OUTPUT_PATH = "/output/entry.txt"
 
